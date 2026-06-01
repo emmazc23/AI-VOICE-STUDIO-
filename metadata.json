@@ -1,0 +1,6 @@
+{
+  "name": "Maryne - AI Assistant",
+  "description": "Bilingual AI twin and portfolio of Maryne Lasry, powered by Gemini text-to-speech, interactive voice visualizer, and hands-free voice chat. Explore her events, PR, and communications experience.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
